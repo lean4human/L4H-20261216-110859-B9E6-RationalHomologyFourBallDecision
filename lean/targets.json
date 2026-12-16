@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-110859-B9E6-RationalHomologyFourBallDecision",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "a9d4baf9a32c6ca97ed169b90210500a8caa886658094e39c60033f2b212c163",
+      "source": {
+        "revision": "5ee3d2d3381a3a46da52b443e25309e836f6fba3",
+        "path": "README.md",
+        "sha256": "0ceb2ba3af6901974ed6d6d5e430b1bf7f9d7a3e990d423316660a9f40ef30d9",
+        "authors": [
+          "Open Problem Garden (rybu)",
+          "Andrew Casson"
+        ],
+        "locator": "Open Problem Garden, node 37145, Problem, rational coefficients",
+        "prior_credit": "The Garden asks for a computable criterion. Şavk attributes the rational filling problem to Casson, as recorded in the Kirby list."
+      },
+      "reading": {
+        "en": {
+          "statement": "Is there an algorithm that decides whether a given triangulated rational homology three-sphere bounds a smooth rational homology four-ball?",
+          "title": "Deciding smooth rational homology ball fillings",
+          "value": "Can a computable invariant detect exactly the zero class in rational homology cobordism?"
+        },
+        "zh": {
+          "statement": "给定一个有理同调三球面的有限三角剖分，是否有算法判定它能否作为某个光滑有理同调四球的边界？",
+          "title": "有理同调四球填充的可判定性",
+          "value": "可计算不变量能否恰好识别有理同调配边群的零元？"
+        }
+      }
+    }
+  }
 }
