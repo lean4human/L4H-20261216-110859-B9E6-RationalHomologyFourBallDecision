@@ -1,0 +1,106 @@
+{
+  "clauses": [
+    {
+      "excerpt": "computable",
+      "id": "algorithm",
+      "lean_fragment": "ComputablePred p",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "complete",
+      "id": "complete",
+      "lean_fragment": "p c ↔ fills37145 R",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "homology $ 3 $-spheres",
+      "id": "input",
+      "lean_fragment": "pattern37145 R X {0,3}",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "bound",
+      "id": "boundary",
+      "lean_fragment": "(𝓡∂ 4).boundary W",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "homology $ 4 $-balls",
+      "id": "ball",
+      "lean_fragment": "pattern37145 R W {0}",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "(rational)",
+      "id": "coefficients",
+      "lean_fragment": "test37145 ℚ",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-5ee3d2d3381a3a46da52b443e25309e836f6fba3",
+  "reading": {
+    "en": {
+      "contribution": "Can a computable invariant detect exactly the zero class in rational homology cobordism?",
+      "credit": "The Garden asks for a computable criterion. Şavk attributes the rational filling problem to Casson, as recorded in the Kirby list.",
+      "motivation": "Known classifications for particular surgeries leave arbitrary rational homology spheres to be tested.",
+      "statement": "Is there an algorithm that decides whether a given triangulated rational homology three-sphere bounds a smooth rational homology four-ball?",
+      "title": "Deciding smooth rational homology ball fillings"
+    },
+    "zh": {
+      "contribution": "可计算不变量能否恰好识别有理同调配边群的零元？",
+      "credit": "题库要求可计算判据。Şavk 指出，有理同调球填充问题由 Casson 提出，收录于 Kirby 问题集。",
+      "motivation": "特定手术的分类结果仍留下任意有理同调三球面的判定问题。",
+      "statement": "给定一个有理同调三球面的有限三角剖分，是否有算法判定它能否作为某个光滑有理同调四球的边界？",
+      "title": "有理同调四球填充的可判定性"
+    }
+  },
+  "repository": "lean4human/L4H-20261216-110859-B9E6-RationalHomologyFourBallDecision",
+  "review_scope": {
+    "boundary_cases": "Unused vertices and repeated faces do not change the underlying space. A total test can return arbitrary answers on invalid codes. Validity of the promise is decidable by link tests and finite simplicial homology.",
+    "correspondence": {
+      "conclusion": "The same total predicate must decide every promised input correctly.",
+      "correspondence": "An effective complete set of invariants with a terminating decision rule yields the predicate. Conversely its truth value itself is a computable invariant because the boundary condition depends only on the underlying three-manifold. An enumeration of possible fillings only detects positive cases.",
+      "definitions": "A vertex count and a list of finite faces represent their union in barycentric coordinates. The homology pattern requires a free module of rank one in the listed degrees and a zero module elsewhere. The coefficient ring is ℚ in both the input and filling.",
+      "hypotheses": "Use ordinary singular homology with rational coefficients. Input a finite triangulation of a closed three-manifold. A filling must be compact, smooth and have precisely the given boundary.",
+      "reviewer": "site-review-sJAunkm8qIc_na9YybWEdHrGkzVOV33nhHTSSQe5iz8",
+      "scope": "A homeomorphism of the closed three-dimensional boundary to the given space suffices by uniqueness of smoothing in dimension three. Both spaces are unoriented here. A connected filling with sphere boundary and point homology over the chosen ring is orientable, by the relative top homology sequence. One can choose its orientation to match the boundary.",
+      "source_statement": "Is there an algorithm that decides whether a given triangulated rational homology three-sphere bounds a smooth rational homology four-ball?"
+    },
+    "dependencies": "Mathlib singular homology with module coefficients, smooth manifolds with boundary and topological spaces. Use computable predicates on a natural number paired with nested lists of natural numbers.",
+    "domains": "Use ordinary singular homology with rational coefficients. Input a finite triangulation of a closed three-manifold. A filling must be compact, smooth and have precisely the given boundary.",
+    "nonvacuity": "The boundary of the four-simplex has sphere homology and bounds a standard smooth ball.",
+    "preparer": "site-publication-5ee3d2d3381a3a46da52b443e25309e836f6fba3",
+    "reviewer": "site-review-sJAunkm8qIc_na9YybWEdHrGkzVOV33nhHTSSQe5iz8",
+    "source_sha256": "0ceb2ba3af6901974ed6d6d5e430b1bf7f9d7a3e990d423316660a9f40ef30d9",
+    "target_digest": "a9d4baf9a32c6ca97ed169b90210500a8caa886658094e39c60033f2b212c163"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Open Problem Garden (rybu)",
+      "Andrew Casson"
+    ],
+    "locator": "Open Problem Garden, node 37145, Problem, rational coefficients",
+    "path": "README.md",
+    "prior_credit": "The Garden asks for a computable criterion. Şavk attributes the rational filling problem to Casson, as recorded in the Kirby list.",
+    "revision": "5ee3d2d3381a3a46da52b443e25309e836f6fba3",
+    "sha256": "0ceb2ba3af6901974ed6d6d5e430b1bf7f9d7a3e990d423316660a9f40ef30d9"
+  },
+  "source_digest": "0ceb2ba3af6901974ed6d6d5e430b1bf7f9d7a3e990d423316660a9f40ef30d9",
+  "sources": {
+    "README.md": {
+      "sha256": "0ceb2ba3af6901974ed6d6d5e430b1bf7f9d7a3e990d423316660a9f40ef30d9"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.AlgebraicTopology.SingularHomology.Basic\nimport Mathlib.Algebra.Category.ModuleCat.Abelian\nimport Mathlib.Algebra.Category.ModuleCat.Colimits\nimport Mathlib.Geometry.Manifold.Instances.Real\nimport Mathlib.Geometry.Manifold.IsManifold.InteriorBoundary\nimport Mathlib.Computability.RE\n\nopen AlgebraicTopology Manifold\nopen scoped ContDiff Manifold\n\nabbrev Code37145 := ℕ × List (List ℕ)\n\ndef underlying37145 (c : Code37145) : TopCat.{0} :=\n  TopCat.of {x : Fin c.1 → ℝ // (∑ i, x i) = 1 ∧ (∀ i, 0 ≤ x i) ∧\n    ∃ t ∈ c.2, ∀ i, x i ≠ 0 → i.val ∈ t}\n\nnoncomputable def group37145 (R : Type) [CommRing R] (X : TopCat.{0}) (j : ℕ) :\n    ModuleCat.{0} R :=\n  ((singularHomologyFunctor (ModuleCat R) j).obj (ModuleCat.of R R)).obj X\n\ndef pattern37145 (R : Type) [CommRing R] (X : TopCat.{0}) (D : Set ℕ) : Prop :=\n  ∀ j, (j ∈ D → Nonempty (group37145 R X j ≃ₗ[R] R)) ∧\n    (j ∉ D → Subsingleton (group37145 R X j))\n\ndef sphere37145 (R : Type) [CommRing R] (X : TopCat.{0}) : Prop :=\n  CompactSpace X ∧ pattern37145 R X {0,3} ∧\n    ∃ a : ChartedSpace (EuclideanSpace ℝ (Fin 3)) X,\n      letI := a\n      IsManifold (𝓡 3) ∞ X\n\ndef fills37145 (R : Type) [CommRing R] (X : TopCat.{0}) : Prop :=\n  ∃ W : TopCat.{0}, T2Space W ∧ SecondCountableTopology W ∧ CompactSpace W ∧\n    pattern37145 R W {0} ∧\n    ∃ a : ChartedSpace (EuclideanHalfSpace 4) W,\n      letI := a\n      IsManifold (𝓡∂ 4) ∞ W ∧ Nonempty (↥((𝓡∂ 4).boundary W) ≃ₜ X)\n\ndef test37145 (R : Type) [CommRing R] : Prop :=\n  ∃ p : Code37145 → Prop, ComputablePred p ∧\n    ∀ c, (∀ t ∈ c.2, ∀ i ∈ t, i < c.1) → sphere37145 R (underlying37145 c) →\n      (p c ↔ fills37145 R (underlying37145 c))\n\ndef wishpool_target_prop : Prop := test37145 ℚ",
+    "state": "preparing",
+    "target_digest": "a9d4baf9a32c6ca97ed169b90210500a8caa886658094e39c60033f2b212c163"
+  },
+  "target_id": "proposition"
+}

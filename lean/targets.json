@@ -12,19 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "a9d4baf9a32c6ca97ed169b90210500a8caa886658094e39c60033f2b212c163",
-      "source": {
-        "revision": "5ee3d2d3381a3a46da52b443e25309e836f6fba3",
-        "path": "README.md",
-        "sha256": "0ceb2ba3af6901974ed6d6d5e430b1bf7f9d7a3e990d423316660a9f40ef30d9",
-        "authors": [
-          "Open Problem Garden (rybu)",
-          "Andrew Casson"
-        ],
-        "locator": "Open Problem Garden, node 37145, Problem, rational coefficients",
-        "prior_credit": "The Garden asks for a computable criterion. Şavk attributes the rational filling problem to Casson, as recorded in the Kirby list."
-      },
       "reading": {
         "en": {
           "statement": "Is there an algorithm that decides whether a given triangulated rational homology three-sphere bounds a smooth rational homology four-ball?",
@@ -36,7 +23,44 @@
           "title": "有理同调四球填充的可判定性",
           "value": "可计算不变量能否恰好识别有理同调配边群的零元？"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Unused vertices and repeated faces do not change the underlying space. A total test can return arbitrary answers on invalid codes. Validity of the promise is decidable by link tests and finite simplicial homology.",
+        "correspondence": {
+          "conclusion": "The same total predicate must decide every promised input correctly.",
+          "correspondence": "An effective complete set of invariants with a terminating decision rule yields the predicate. Conversely its truth value itself is a computable invariant because the boundary condition depends only on the underlying three-manifold. An enumeration of possible fillings only detects positive cases.",
+          "definitions": "A vertex count and a list of finite faces represent their union in barycentric coordinates. The homology pattern requires a free module of rank one in the listed degrees and a zero module elsewhere. The coefficient ring is ℚ in both the input and filling.",
+          "hypotheses": "Use ordinary singular homology with rational coefficients. Input a finite triangulation of a closed three-manifold. A filling must be compact, smooth and have precisely the given boundary.",
+          "reviewer": "site-review-sJAunkm8qIc_na9YybWEdHrGkzVOV33nhHTSSQe5iz8",
+          "scope": "A homeomorphism of the closed three-dimensional boundary to the given space suffices by uniqueness of smoothing in dimension three. Both spaces are unoriented here. A connected filling with sphere boundary and point homology over the chosen ring is orientable, by the relative top homology sequence. One can choose its orientation to match the boundary.",
+          "source_statement": "Is there an algorithm that decides whether a given triangulated rational homology three-sphere bounds a smooth rational homology four-ball?"
+        },
+        "dependencies": "Mathlib singular homology with module coefficients, smooth manifolds with boundary and topological spaces. Use computable predicates on a natural number paired with nested lists of natural numbers.",
+        "domains": "Use ordinary singular homology with rational coefficients. Input a finite triangulation of a closed three-manifold. A filling must be compact, smooth and have precisely the given boundary.",
+        "evidence": {
+          "audit_sha256": "e50946e52f63485341c1acdd5cb5f53ad7aca6cd62f6d37abd3cab2c74b3fc91",
+          "owner_pull_request": 1,
+          "proposal_sha256": "457bb0cfc7c7558a89e0d383402310a75af2a02ffa323c65ad494512e33c12a4"
+        },
+        "nonvacuity": "The boundary of the four-simplex has sphere homology and bounds a standard smooth ball.",
+        "preparer": "site-publication-5ee3d2d3381a3a46da52b443e25309e836f6fba3",
+        "reviewer": "site-review-sJAunkm8qIc_na9YybWEdHrGkzVOV33nhHTSSQe5iz8",
+        "source_sha256": "0ceb2ba3af6901974ed6d6d5e430b1bf7f9d7a3e990d423316660a9f40ef30d9",
+        "target_digest": "a9d4baf9a32c6ca97ed169b90210500a8caa886658094e39c60033f2b212c163"
+      },
+      "source": {
+        "authors": [
+          "Open Problem Garden (rybu)",
+          "Andrew Casson"
+        ],
+        "locator": "Open Problem Garden, node 37145, Problem, rational coefficients",
+        "path": "README.md",
+        "prior_credit": "The Garden asks for a computable criterion. Şavk attributes the rational filling problem to Casson, as recorded in the Kirby list.",
+        "revision": "5ee3d2d3381a3a46da52b443e25309e836f6fba3",
+        "sha256": "0ceb2ba3af6901974ed6d6d5e430b1bf7f9d7a3e990d423316660a9f40ef30d9"
+      },
+      "state": "ready",
+      "target_digest": "a9d4baf9a32c6ca97ed169b90210500a8caa886658094e39c60033f2b212c163"
     }
   }
 }
