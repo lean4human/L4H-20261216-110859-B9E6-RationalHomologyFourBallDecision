@@ -1,0 +1,85 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Codes that fail the recognition hypotheses may receive arbitrary answers.",
+      "clause": "algorithm",
+      "conclusion": "Computability supplies a finite terminating test on the encoded input.",
+      "definitions": "A code pairs a finite vertex count with a list of finite faces. The predicate computes a Boolean decision.",
+      "dependencies": "Mathlib encodes finite lists and defines a computable predicate on primitively encodable types.",
+      "hypotheses": "Correctness is required for a valid triangulated homology sphere with rational coefficients.",
+      "nonvacuity": "The boundary of a four-simplex gives a valid positive input and the constant predicates are computable.",
+      "quantifiers": "There exists one total computable predicate that works uniformly on all natural-number codes.",
+      "scope_and_credit": "The Garden asks for effective recognition. A correct indicator is itself a computable invariant of the specified property.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Different triangulations of the same manifold give the same answer because the underlying filling property is invariant.",
+      "clause": "complete",
+      "conclusion": "The test must accept every fillable input and reject every nonfillable one.",
+      "definitions": "The equivalence identifies acceptance with existence of a suitable compact smooth four-manifold.",
+      "dependencies": "A homeomorphism of input three-manifolds transports the boundary identification by composition.",
+      "hypotheses": "The equivalence is guarded by the index bound and the closed three-manifold homology hypothesis.",
+      "nonvacuity": "The standard three-sphere bounds the four-disk, so the positive case is modeled.",
+      "quantifiers": "For every valid input code the same predicate is compared with the existence of a filling.",
+      "scope_and_credit": "Completeness is the exact recognition meaning of the original open question.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The empty realization does not qualify because its homology in degree zero vanishes.",
+      "clause": "input",
+      "conclusion": "Unreduced singular homology is free of rank one in degrees zero and three over the rational coefficient ring and trivial otherwise.",
+      "definitions": "Nonnegative barycentric coordinates summing to one realize the union of the simplices listed in the code.",
+      "dependencies": "Finite simplicial realizations use the subspace topology of a real coordinate space and admit ordinary singular homology.",
+      "hypotheses": "All listed vertex indices lie below the bound. A compact smooth three-manifold model is required.",
+      "nonvacuity": "A finite triangulation of the standard three-sphere gives a realized code satisfying these hypotheses.",
+      "quantifiers": "Every finite code whose realization is a rational homology three-sphere is in the promise domain.",
+      "scope_and_credit": "The source asks about homology spheres and the triangulations provide their finite algorithmic representation.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A closed candidate has empty boundary and cannot supply a nonempty homology sphere.",
+      "clause": "boundary",
+      "conclusion": "The boundary must be homeomorphic to the encoded three-manifold.",
+      "definitions": "The real half-space chart model defines the boundary as the noninterior points of the manifold.",
+      "dependencies": "Topological identification suffices because smooth structures on a topological three-manifold are unique up to diffeomorphism.",
+      "hypotheses": "A candidate is Hausdorff and second countable and has a smooth manifold structure on this model.",
+      "nonvacuity": "The four-disk has a smooth boundary that is homeomorphic to the standard three-sphere.",
+      "quantifiers": "A witness consists of some compact smooth four-manifold and an identification of its entire boundary.",
+      "scope_and_credit": "The model concerns smooth fillings, the category in which the source discussion uses homology cobordism obstructions.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The degree-zero condition excludes an empty witness and prevents a disjoint extra component.",
+      "clause": "ball",
+      "conclusion": "The recognized property is bounding a homology four-ball with the specified coefficients.",
+      "definitions": "The ball pattern uses one copy of the coefficient module in degree zero and zero groups in positive degrees.",
+      "dependencies": "Mathlib constructs singular homology with coefficients in the category of modules over the given ring.",
+      "hypotheses": "Smoothness and compactness are additional requirements, independent of the homology pattern.",
+      "nonvacuity": "The ordinary four-disk is contractible and has precisely the required homology pattern.",
+      "quantifiers": "Every eligible witness must realize the prescribed singular homology in every degree with rational coefficients.",
+      "scope_and_credit": "The source uses homology balls, which need not be contractible or diffeomorphic to the standard disk.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The standard sphere and disk satisfy both coefficient conventions and are genuine instances.",
+      "clause": "coefficients",
+      "conclusion": "The predicate decides the one coefficient version throughout its stated promise domain.",
+      "definitions": "Both the input homology and the filling homology use the same rational coefficients.",
+      "dependencies": "Changing the coefficient ring changes the functorial homology tests throughout the frozen proposition.",
+      "hypotheses": "Rational homology allows torsion in the integral homology of the input and the filling.",
+      "nonvacuity": "The two code domains have concrete members such as a finite triangulation of the standard three-sphere.",
+      "quantifiers": "The algorithm question fixes the ring to the rational coefficients before quantifying over codes or fillings.",
+      "scope_and_credit": "The parentheses in the archived Problem paragraph signal the separate integral and rational versions.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "457bb0cfc7c7558a89e0d383402310a75af2a02ffa323c65ad494512e33c12a4",
+  "repository": "lean4human/L4H-20261216-110859-B9E6-RationalHomologyFourBallDecision",
+  "reviewer_operation": "site-review-sJAunkm8qIc_na9YybWEdHrGkzVOV33nhHTSSQe5iz8",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The rational instance retains the same finite input representation, smoothness and boundary test, and applies rational homology on both sides. This permits the integral torsion absent in the integer version. The claim is the effective question in the archive, while Problem T in Section 3.2 of the cited survey provides the topological recognition setting.",
+  "source_digest": "0ceb2ba3af6901974ed6d6d5e430b1bf7f9d7a3e990d423316660a9f40ef30d9",
+  "target_id": "proposition"
+}
